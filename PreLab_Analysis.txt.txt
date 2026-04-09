@@ -1,0 +1,25 @@
+PART 1 LAB ANALYSIS 
+
+1. Which sections are crowded? 
+
+Navigation Bar: The nav bar is too narrow. The links are practically touching the top and bottom edges, making the menu feel squeezed. 
+
+About Me Section: This area feels cluttered because the profile image and the bio paragraph are stacked too closely without enough vertical breathing room. 
+
+Contact Info: The email and phone number are cramped together, making the information harder to distinguish. 
+
+2. Which elements lack spacing? 
+
+Section Headings: There is almost no gap between the section titles and the content below them, creating a messy look inside the white boxes. 
+
+List Items: The items under Hobbies and Favorite Websites are too close to each other. They need more vertical separation to improve. 
+
+Header Content: The name and degree title are too close to the edges of the green background. It needs more internal padding to look like a proper hero banner. 
+
+3. What layout problems do you see? 
+
+Lack of Visual Hierarchy: Without distinct borders or enough margin between sections, the page looks like one continuous block. It’s hard to tell where one topic ends and the next begins. 
+
+Box Sizing Issues: Using the default box model makes it difficult to manage widths when adding padding. Without box-sizing: border-box, the containers might expand awkwardly and break the alignment. 
+
+Text Readability: The line-height is too tight. The paragraphs look dense, which makes the overall reading experience feel "heavy" and unprofessional. 
